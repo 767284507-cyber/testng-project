@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="testng-results.xsl"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--表示这个文件去写的时候必须遵守TestNG的一些语法-->
+<suite name="项目名称(测试项目)" verbose="1" parallel="false">
+    <test name="注册模块">
+        <classes>
+            <class name="com.api.register.RegisterTest"/>
+        </classes>
+    </test>
+
+    <test name="登录模块">
+        <classes>
+            <class name="com.api.login.TestLogin2"/>
+<!--            <parameter name="username" value="admin"></parameter>-->
+<!--            <parameter name="password" value="123456"></parameter>-->
+        </classes>
+<!--        <classes>-->
+<!--            <class name="com.api.login.TestLogin"/>-->
+<!--        </classes>-->
+
+    </test>
+
+</suite>
