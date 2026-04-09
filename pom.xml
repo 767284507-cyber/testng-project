@@ -13,97 +13,54 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <allure.version>2.29.0</allure.version>
-        <aspectj.version>1.9.4</aspectj.version>
+        <aspectj.version>1.9.22</aspectj.version>
     </properties>
 
-    <repositories>
-        <repository>
-            <id>aliyunmaven</id>
-            <name>阿里云公共仓库</name>
-            <url>https://maven.aliyun.com/repository/public</url>
-            <releases>
-                <enabled>true</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
-    </repositories>
-
-    <pluginRepositories>
-        <pluginRepository>
-            <id>aliyunmaven</id>
-            <name>阿里云插件仓库</name>
-            <url>https://maven.aliyun.com/repository/public</url>
-            <releases>
-                <enabled>true</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </pluginRepository>
-    </pluginRepositories>
     <dependencies>
-<!--        testng-->
+        <!--        testng-->
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
             <version>7.12.0</version>
         </dependency>
-<!--        junit-->
-        <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <version>5.8.1</version>
-            <scope>test</scope>
-        </dependency>
-
-<!--    Allure -->
+        <!--    Allure -->
         <dependency>
             <groupId>io.qameta.allure</groupId>
             <artifactId>allure-testng</artifactId>
             <version>${allure.version}</version>
         </dependency>
-<!--        aspectjweaver maven坐标-->
+        <!--        aspectjweaver maven坐标-->
         <dependency>
             <groupId>org.aspectj</groupId>
             <artifactId>aspectjweaver</artifactId>
             <version>${aspectj.version}</version>
         </dependency>
     </dependencies>
-<!--    构建allure的插件，AOP拦截测试结果-->
-      <build>
+    <!--    构建allure的插件，AOP拦截测试结果-->
+    <build>
         <plugins>
             <plugin>
-<!--                maven-surefire-plugin配合testng/junit执行测试用例的maven插件-->
+                <!--                maven-surefire-plugin配合testng/junit执行测试用例的maven插件-->
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.2</version>
                 <configuration>
-<!--                    测试失败后，是否忽略并开始测试-->
+                    <!--                    测试失败后，是否忽略并开始测试-->
                     <testFailureIgnore>true</testFailureIgnore>
                     <suiteXmlFiles>
-<!--                        testng配置文件名称-->
+                        <!--                        testng配置文件名称-->
                         <suiteXmlFile>testng.xml</suiteXmlFile>
                     </suiteXmlFiles>
-<!--                    设置参数命令行-->
+                    <!--                    设置参数命令行-->
                     <argLine>
                         -Dfile.encoding=utf-8
-<!--                        配置器拦截-->
-                        -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
                     </argLine>
                     <systemPropertyVariables>
-<!--                        配置allure结果存储路径，${project.build.directory}表示target目录-->
+                        <!--                        配置allure结果存储路径，${project.build.directory}表示target目录-->
                         <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
                     </systemPropertyVariables>
                 </configuration>
-                <dependencies>
-                    <dependency>
-                        <groupId>org.aspectj</groupId>
-                        <artifactId>aspectjweaver</artifactId>
-                        <version>${aspectj.version}</version>
-                    </dependency>
-                </dependencies>
+
             </plugin>
 
             <plugin>
@@ -111,13 +68,12 @@
                 <artifactId>allure-maven</artifactId>
                 <version>2.15.0</version>
                 <configuration>
-                    <reportVersion>${aspectj.version}</reportVersion>
+                    <reportVersion>${allure.version}</reportVersion>
                     <resultsDirectory>${project.build.directory}/allure-results</resultsDirectory>
                 </configuration>
             </plugin>
         </plugins>
     </build>
-
 
 
 </project>
