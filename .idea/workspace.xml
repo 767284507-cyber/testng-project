@@ -4,184 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9153c43-8c31-456b-a278-ae34c1a1c1d8" name="Changes" comment="test">
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/allure-model-2.27.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/allure-plugin-api-2.29.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/byte-buddy-1.14.9.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-text-1.3.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/freemarker-2.3.32.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/opencsv-4.6.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/custom-logo-plugin/custom-logo-plugin-2.29.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/allure-jira-commons-2.29.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/byte-buddy-1.14.9.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/screen-diff-plugin/screen-diff-plugin-2.29.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/allure-jira-commons-2.29.0.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/byte-buddy-1.14.9.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/behaviors_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/custom_logo_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/jira_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/junit_xml_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/lib2.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/lib3.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/packages_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/screen_diff_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/testng_project_1_0_SNAPSHOT.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/trx_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/xctest_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/xmlwise_1_2_11.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/xray_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/xunit_xml_plugin_2_30_0.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/main.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/test.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/bin/allure" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/bin/allure" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/bin/allure.bat" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/bin/allure.bat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/config/allure-cucumber.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/config/allure-cucumber.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/config/allure-junit.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/config/allure-junit.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/config/allure.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/config/allure.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/allure-commandline-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/allure-commandline-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/allure-generator-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/allure-generator-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/allure-model-2.28.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/allure-plugin-api-2.30.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/allure1-model-1.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/allure1-model-1.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/annotations-15.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/annotations-15.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-beanutils-1.9.4.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-beanutils-1.9.4.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-codec-1.11.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-codec-1.11.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-collections-3.2.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-collections-3.2.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-collections4-4.4.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-collections4-4.4.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-io-2.16.1.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-io-2.16.1.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-lang3-3.14.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-lang3-3.14.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-logging-1.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/commons-logging-1.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/commons-text-1.11.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/config/jetty-logging.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/config/jetty-logging.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/config/logback.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/config/logback.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-ext-tables-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-ext-tables-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-ast-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-ast-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-builder-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-builder-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-collection-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-collection-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-data-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-data-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-dependency-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-dependency-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-format-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-format-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-html-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-html-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-misc-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-misc-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-options-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-options-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-sequence-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-sequence-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/flexmark-util-visitor-0.62.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/flexmark-util-visitor-0.62.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/freemarker-2.3.33.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/httpclient-4.5.14.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/httpclient-4.5.14.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/httpcore-4.4.16.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/httpcore-4.4.16.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jackson-annotations-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jackson-annotations-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jackson-core-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jackson-core-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jackson-databind-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/jackson-databind-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jackson-dataformat-xml-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jackson-dataformat-xml-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jackson-dataformat-yaml-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jackson-dataformat-yaml-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jackson-module-jaxb-annotations-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jackson-module-jaxb-annotations-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jakarta.activation-api-1.2.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jakarta.activation-api-1.2.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jakarta.xml.bind-api-2.3.3.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jakarta.xml.bind-api-2.3.3.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/javax.activation-api-1.2.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/javax.activation-api-1.2.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/javax.servlet-api-3.1.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/javax.servlet-api-3.1.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jaxb-api-2.3.1.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jaxb-api-2.3.1.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jaxb-utils-1.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jaxb-utils-1.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jcommander-1.82.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jcommander-1.82.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jetty-http-9.4.53.v20231009.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jetty-http-9.4.53.v20231009.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jetty-io-9.4.53.v20231009.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jetty-io-9.4.53.v20231009.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jetty-server-9.4.53.v20231009.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jetty-server-9.4.53.v20231009.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/jetty-util-9.4.53.v20231009.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jetty-util-9.4.53.v20231009.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/logback-classic-1.3.14.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/logback-classic-1.3.14.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/logback-core-1.3.14.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/logback-core-1.3.14.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/opencsv-5.9.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/properties-2.0.RC5.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/properties-2.0.RC5.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/slf4j-api-2.0.13.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/slf4j-api-2.0.13.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/snakeyaml-2.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/snakeyaml-2.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/stax2-api-4.2.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/stax2-api-4.2.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/tika-core-2.9.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/tika-core-2.9.2.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/lib/woodstox-core-6.7.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/woodstox-core-6.6.1.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/README.txt" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/README.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/behaviors-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/behaviors-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/behaviors-plugin/behaviors-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/behaviors-plugin/behaviors-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/behaviors-plugin/static/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/behaviors-plugin/static/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/custom-logo-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/custom-logo-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/custom-logo-plugin/custom-logo-plugin-2.30.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/custom-logo-plugin/static/custom-logo.svg" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/custom-logo-plugin/static/custom-logo.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/custom-logo-plugin/static/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/custom-logo-plugin/static/styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/jira-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/jira-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/allure-jira-commons-2.30.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/annotations-13.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/annotations-13.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/converter-jackson-2.11.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/converter-jackson-2.11.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/jackson-annotations-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/jackson-annotations-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/jackson-core-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/jackson-core-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/jackson-databind-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/lib/jackson-databind-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/kotlin-stdlib-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/kotlin-stdlib-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/kotlin-stdlib-common-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/kotlin-stdlib-common-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/kotlin-stdlib-jdk7-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/kotlin-stdlib-jdk7-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/kotlin-stdlib-jdk8-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/kotlin-stdlib-jdk8-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/okhttp-4.12.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/okhttp-4.12.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/okio-jvm-3.6.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/okio-jvm-3.6.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/jira-plugin/lib/retrofit-2.11.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/jira-plugin/lib/retrofit-2.11.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/junit-xml-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/junit-xml-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/junit-xml-plugin/junit-xml-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/junit-xml-plugin/junit-xml-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/packages-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/packages-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/packages-plugin/packages-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/packages-plugin/packages-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/packages-plugin/static/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/packages-plugin/static/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/screen-diff-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/screen-diff-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/screen-diff-plugin/screen-diff-plugin-2.30.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/screen-diff-plugin/static/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/screen-diff-plugin/static/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/screen-diff-plugin/static/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/screen-diff-plugin/static/styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/trx-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/trx-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/trx-plugin/trx-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/trx-plugin/trx-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xctest-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xctest-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xctest-plugin/lib/xmlwise-1.2.11.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xctest-plugin/lib/xmlwise-1.2.11.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xctest-plugin/xctest-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xctest-plugin/xctest-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/allure-jira-commons-2.30.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/annotations-13.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/annotations-13.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/converter-jackson-2.11.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/converter-jackson-2.11.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/jackson-annotations-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/jackson-annotations-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/jackson-core-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/jackson-core-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/jackson-databind-2.17.2.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/jackson-databind-2.17.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/kotlin-stdlib-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/kotlin-stdlib-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/kotlin-stdlib-common-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/kotlin-stdlib-common-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/kotlin-stdlib-jdk7-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/kotlin-stdlib-jdk7-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/kotlin-stdlib-jdk8-1.9.10.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/kotlin-stdlib-jdk8-1.9.10.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/okhttp-4.12.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/okhttp-4.12.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/okio-jvm-3.6.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/okio-jvm-3.6.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/lib/retrofit-2.11.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/lib/retrofit-2.11.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xray-plugin/xray-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xray-plugin/xray-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xunit-xml-plugin/allure-plugin.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xunit-xml-plugin/allure-plugin.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.allure/allure-2.30.0/plugins/xunit-xml-plugin/xunit-xml-plugin-2.30.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/.allure/allure-2.29.0/plugins/xunit-xml-plugin/xunit-xml-plugin-2.29.0.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/bullet_point.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/collapseall.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/emailable-report.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/failed.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/jquery-3.6.0.min.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/junitreports/TEST-com.api.login.TestLogin2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/junitreports/TEST-com.api.register.RegisterTest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/navigator-bullet.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/passed.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/skipped.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/testng-reports.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/testng-reports.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/testng-reports1.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/testng-reports2.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/testng-results.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/项目名称/注册模块.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/项目名称/注册模块.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/项目名称/登录模块.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/项目名称/登录模块.xml" beforeDir="false" />
-    </list>
+    <list default="true" id="e9153c43-8c31-456b-a278-ae34c1a1c1d8" name="Changes" comment="test" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -208,12 +31,12 @@
     &quot;assignee&quot;: &quot;767284507-cyber&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/767284507-cyber/testing-project&quot;,
-    &quot;accountId&quot;: &quot;91ccc35c-570b-4de7-b9d1-b350b54ad076&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/767284507-cyber/testng-project",
+    "accountId": "91ccc35c-570b-4de7-b9d1-b350b54ad076"
   }
-}</component>
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -265,7 +88,7 @@
     "TestNG.TestLogin.testLogin.executor": "Run",
     "TestNG.TestLogin2.executor": "Run",
     "TestNG.TestLogin2.testlog2.executor": "Run",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "matser",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/chaoyan/IdeaProjects/testng-project",
     "project.structure.last.edited": "Modules",
